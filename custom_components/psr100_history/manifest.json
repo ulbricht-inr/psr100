@@ -1,0 +1,10 @@
+{
+  "domain": "psr100_history",
+  "name": "PSR100 Ring History",
+  "codeowners": [],
+  "dependencies": ["mqtt", "recorder"],
+  "documentation": "https://github.com/local/psr100_history",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "0.1.0"
+}

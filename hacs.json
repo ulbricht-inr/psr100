@@ -1,0 +1,7 @@
+{
+  "name": "PSR100 Ring History",
+  "render_readme": true,
+  "domains": ["sensor", "button", "switch"],
+  "homeassistant": "2025.1.0"
+}
+

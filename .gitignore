@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pio/
+ring_logs/
+captures/
+*.log
+
+# Local credentials. Copy the example and keep the real file private.
+esp32_c3_psr100/include/config.h
+esp32_c3_psr100/include/config.h~
+
